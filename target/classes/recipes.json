@@ -1,0 +1,71 @@
+[
+  
+  {
+    "cuisine": "Mexican",
+    "title": "Chicken Tacos",
+    "rating": 4.7,
+    "prep_time": 20,
+    "cook_time": 15,
+    "total_time": 35,
+    "description": "Soft tacos filled with seasoned chicken, lettuce, and cheese.",
+    "nutrients": {
+      "calories": "320 kcal",
+      "carbohydrateContent": "28 g",
+      "cholesterolContent": "55 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "22 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Indian",
+    "title": "Butter Chicken",
+    "rating": 4.9,
+    "prep_time": 25,
+    "cook_time": 40,
+    "total_time": 65,
+    "description": "Creamy tomato-based curry with tender chicken pieces.",
+    "nutrients": {
+      "calories": "430 kcal",
+      "carbohydrateContent": "15 g",
+      "cholesterolContent": "95 mg",
+      "fiberContent": "2 g",
+      "proteinContent": "30 g"
+    },
+    "serves": "4 servings"
+  },
+  {
+    "cuisine": "Japanese",
+    "title": "Sushi Rolls",
+    "rating": 4.6,
+    "prep_time": 30,
+    "cook_time": 0,
+    "total_time": 30,
+    "description": "Rice rolls with fresh fish, avocado, and cucumber.",
+    "nutrients": {
+      "calories": "200 kcal",
+      "carbohydrateContent": "36 g",
+      "cholesterolContent": "25 mg",
+      "fiberContent": "3 g",
+      "proteinContent": "8 g"
+    },
+    "serves": "2 servings"
+  },
+  {
+    "cuisine": "French",
+    "title": "Ratatouille",
+    "rating": 4.5,
+    "prep_time": 20,
+    "cook_time": 45,
+    "total_time": 65,
+    "description": "Vegetable stew with zucchini, eggplant, and tomatoes.",
+    "nutrients": {
+      "calories": "150 kcal",
+      "carbohydrateContent": "18 g",
+      "cholesterolContent": "0 mg",
+      "fiberContent": "5 g",
+      "proteinContent": "4 g"
+    },
+    "serves": "4 servings"
+  }
+]
